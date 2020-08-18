@@ -1,6 +1,6 @@
 ###[Aug 10, 2020] Some reflections on alpha version 0.2
 
-I never suspected that this will such a crazy task. 
+I never suspected that this will be such a crazy task. 
 
 Although the languages are rather close and influenced each other, the amount of detail necessary for the correct translation are mind-boggling.
 
