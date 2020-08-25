@@ -1,3 +1,5 @@
+### [Aug 24, 2020] Version 0.4 posted. Many small corrections,; POD and __DATA__ statement processing implemented. 
+
 ### [Aug 18, 2020] Version 0.3 posted. Python 3.8 used as the target language
 
 While Python 3.8 is not widespread, especially in corporate env. it is much easier to translate to it from Perl that to version 2.7 that was used in version 0.2 
